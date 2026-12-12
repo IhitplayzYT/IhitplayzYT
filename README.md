@@ -65,6 +65,9 @@
 ![ProtoBuf](https://img.shields.io/badge/ProtoBuf-2C3E50?style=for-the-badge&logo=protobuf&logoColor=white)
 ![Proc Macros in Rust](https://img.shields.io/badge/Proc%20Macros%20in%20Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Hadoop](https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ---
 
 <img src="https://streak-stats.demolab.com?user=IhitplayzYT&theme=dark" />
@@ -134,7 +137,27 @@
 - [Rust]: Ratatoskr -> A daily necessity TUI suite consisting of notes, todos, journals, pomodero, finance tracking, calender event tracking, customisable themes
 - [Rust,llvm]: Compiler -> A compiler for rust like language supporting control flow,conditionals,structs,enums and recursion in a loosely couple stack, consisting of tokenising,lexing,semantic analysis,Ir gen
 - [Rust]: Interpretor -> An interpretor for a rust like language supporting control flow,conditionals,structs,enums and recursion in a loosely couple stack, consisting of tokenising,lexing,semantic analysis,parsing and tree walking
-- TO BE UPDATED
+- [Rust]: AutoRcT -> An rule based auto compiler/build/run engine for projects to make executable live after code changes
+- [Go]: BalEt -> An asynchronous lazy evalution based Load Balancer written in Golang
+- [Rust]: Consensemones -> A distributed consensus mechanism for agreement inspired on chemical(vote) mix caused due to hormonal(agreement,conflict and freshness) release from cell(Nodes) localities
+- [Python, Mutagen]: FMaT -> A tool for quickly normalising file names and properly embedding correct ID3 tags for a music repository using fast autofill using MusicBrainz and iCloud query of music metadata and details
+- [Rust]: GradiCulaR -> A mini autograd engine in rust to be used in AiuWLz for loss computation via diffrenciation on a self building computation graph
+- [Rust]: HashViz -> A hash visualiser for fast hash comparisons usiong charecter sampleing from hash by density based sampling from hash
+- [Rust]: JQyr0 -> Remote file query configuration tool to use custom .azq custom files for synchronised project from a source of truth server to any local client
+- [Rust]: McRs -> A rust lib of proc_macro utilities
+- [Python, PyTorch]: OsMofuse -> A diffusion based agentic mutlimodal media generator with A2P(For diffusion probabilistic payments and purchase findings) and A2A support
+- [Python, RAG, Qdrant, RAGAS, DeepEval]: QwRTO -> An adaptive multi modal RAG engine featuring hybrid search, DBSF ColBERT, GraphRAG, identity based access control, self correction and eval suite for Koql
+- [Rust]: Reporsion -> Fixing and streamlining the nested git repo issue by taking a backprop inspired soluution of smarter collagative gitignores
+- [Rust]: RLNet -> A RL network routing optimizer from scratch in Rust using VNetRT network routing environment
+- [Rust, CUDA, NVRTC]: TZoR -> A CUDA and rayon parallelised Tensor lib in Rust with tensor ops,tensor wrangling and autograd support
+- [C++,Python,ROS2,Gazebo]: UrIZ -> A agentic precision robotic armature system/suite in Gazebo
+- [C,x86-16 Assm]: VGrender -> A BIOS VGA renderer for BMP images and Geometric shapes(Used in OS_from_scratch)
+- [Python, PyTorch, StableBaselines]: WrlD-_zR0 -> A RLAIF based synthetic stock market to build diversified MoE for Predicting Stock Performance
+- [Rust,Axum]: XnkRs -> A full stack compliance based secure microservices based asynchronously loosely coupled WebApp
+- [Rust]: YFSpectex -> A tool to build a smart automated test suites for Rust code using Formal specification queries
+- [Rust, Polars]: DfPr -> A dataframe library with a polars wrapper for the compatibility with TZoR lib
+- [Rust,Python,Java,Hadoop,Ansible,Github Workflows,Docker,Kubernetes,CUDA,OpenTelemetry,Prometheus,Grafana,Yeager,Loki]: YerViola -> A full scale distributed compute cluster for running heterogenous workloads heuristically across constrained nodes by buiilding up Spark inspired execution plans for pipelining, automated routing, scheduling and sharding of tasks and AI workloads
+- UPDATED on 12/12/2026
 ---
 ## 🌐 - How to reach me: 
 [LinkedIn](https://www.linkedin.com/in/ihit-acharya/)

@@ -68,6 +68,7 @@
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Apache Hadoop](https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-222222?style=for-the-badge&logo=comfyui&logoColor=white)
 ---
 
 <img src="https://streak-stats.demolab.com?user=IhitplayzYT&theme=dark" />
@@ -156,6 +157,7 @@
 - [Rust,Axum]: XnkRs -> A full stack compliance based secure microservices based asynchronously loosely coupled WebApp
 - [Rust]: YFSpectex -> A tool to build a smart automated test suites for Rust code using Formal specification queries
 - [Rust, Polars]: DfPr -> A dataframe library with a polars wrapper for the compatibility with TZoR lib
+- [Rust,CUDA,NVRTC]: AiuWlz -> AI Unified Wrangling Libz a full suite of modules to build modern AI, ML ,DL and GenAI models and products
 - [Rust,Python,Java,Hadoop,Ansible,Github Workflows,Docker,Kubernetes,CUDA,OpenTelemetry,Prometheus,Grafana,Yeager,Loki]: YerViola -> A full scale distributed compute cluster for running heterogenous workloads heuristically across constrained nodes by buiilding up Spark inspired execution plans for pipelining, automated routing, scheduling and sharding of tasks and AI workloads
 - UPDATED on 12/12/2026
 ---

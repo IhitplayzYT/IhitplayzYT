@@ -162,6 +162,7 @@
 - [Rust,Python,Java,Hadoop,Ansible,Github Workflows,Docker,Kubernetes,CUDA,OpenTelemetry,Prometheus,Grafana,Yeager,Loki]: YerViola -> A full scale distributed compute cluster for running heterogenous workloads heuristically across constrained nodes by buiilding up Spark inspired execution plans for pipelining, automated routing, scheduling and sharding of tasks and AI workloads
 - [Python, PyTorch, Transformers]: UdMe -> An image inpainting model usign the TransUnet Architecture to learn generated mask fills for custom data inpainting
 - [Python]: Yhidra -> A small AI generated tool for quick data annotation by efficicnising creationg of masks pairs and prepraration of traingin data for UdMe
+- [Python,PyTorch,Transformers]: Nestle -> A smart file browser using embeddings to generate smarter multimodal search responses to search images,videos,audios,texts using text queries
 - UPDATED on 12/12/2026
 ---
 ## 🌐 - How to reach me: 

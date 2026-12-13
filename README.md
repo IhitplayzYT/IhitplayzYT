@@ -4,7 +4,7 @@
 
 # Hi, I'm Ihit Acharya
 
-> I'm pursuing a degree in **Computer Science and Financial Technology**, passionate about **Systems programming** and **Low-Level** working intricacies of **Computer Architectures** mainly in the field of **Linux** .**Nice** to **Meet You!**
+> I'm pursuing a degree in **Computer Science and Financial Technology**, passionate about **Systems programming**, **Generative AI**, **Deep learning** and **Low-Level** working intricacies of **Computer Architectures** mainly in the field of **Linux** .**Nice** to **Meet You!**
 
 ---
 
